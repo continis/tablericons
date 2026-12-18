@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 (2026-12-18)
+
+* Update to Tabler icons v3.59.0
+
 ## 1.1.1 (2026-08-08)
 
 * Update to Tabler icons v3.46.0
